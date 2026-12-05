@@ -1,0 +1,8 @@
+,Baseline (14 fitur),Extended (semua fitur)
+Decision Tree,0.609,0.6767
+Extra Trees,0.7031,0.7964
+KNN,0.6409,0.6823
+Logistic Regression,0.6568,0.7551
+Naive Bayes,0.5578,0.641
+Random Forest,0.6822,0.7962
+SVM,0.6974,0.7599
